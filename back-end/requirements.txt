@@ -7,14 +7,14 @@ async-timeout==3.0.1
 attrs
 backcall
 bidict
-certifi==2021.5.30
+certifi==2024.7.4
 cffi
 chardet
 coverage
 cryptography
 Cython
 decorator
-dnspython==1.16.0
+dnspython==2.6.1
 eventlet
 gast==0.2.2
 google-pasta==0.2.0
@@ -42,7 +42,7 @@ parso
 pexpect
 pickleshare
 prompt-toolkit
-protobuf==3.17.2
+protobuf==7.34.0rc1
 ptyprocess
 pycparser
 Pygments
